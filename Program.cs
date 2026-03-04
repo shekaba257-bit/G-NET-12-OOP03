@@ -57,6 +57,24 @@ namespace Assignment_Seesion03_OOP
 
 
             #endregion
+
+            #region Part02
+            //Cinema cinema = new Cinema("Galaxy Cinema");
+
+            //cinema.OpenCinema();
+
+            //Ticket t1 = new StandardTicket("Avengers", 100, "A5");
+            //Ticket t2 = new VIPTicket("Oppenheimer", 200, true);
+            //Ticket t3 = new IMAXTicket("Avatar 2", 150, true);
+
+            //cinema.AddTicket(t1);
+            //cinema.AddTicket(t2);
+            //cinema.AddTicket(t3);
+
+            //cinema.PrintAllTickets();
+
+            //cinema.CloseCinema();
+            #endregion
         }
     }
 }
